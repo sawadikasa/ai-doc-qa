@@ -1,0 +1,20 @@
+{
+  "name": "ai-doc-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DocQA — AI document Q&A (RAG) demo with cited answers",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^3.1.0"
+  }
+}
