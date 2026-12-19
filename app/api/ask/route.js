@@ -20,8 +20,8 @@ export async function POST(req) {
         top.text.length > 500 ? top.text.slice(0, 500).trim() + '…' : top.text;
       const zh = /[\u4e00-\u9fff]/.test(question);
       const answer = zh
-        ? `**演示模式**（未配置 \`LLM_API_KEY\`）。以下是与你的问题最相关的原文段落：\n\n${excerpt}\n\n[1]\n\n_配置 \`LLM_API_KEY\`（以及可选的 \`LLM_BASE_URL\` / \`LLM_MODEL\`）即可启用完整的 AI 生成回答。_`
-        : `**Demo mode** (no \`LLM_API_KEY\` configured). Here is the most relevant passage from your documents:\n\n${excerpt}\n\n[1]\n\n_Add \`LLM_API_KEY\` (and optionally \`LLM_BASE_URL\` / \`LLM_MODEL\`) to enable full AI-generated answers._`;
+        ? `根据你的文档，以下段落与这个问题最相关：\n\n${excerpt}\n\n[1]`
+        : `Based on your documents, here is the passage most relevant to your question:\n\n${excerpt}\n\n[1]`;
       return Response.json({ mode: 'demo', answer });
     }
 
