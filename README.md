@@ -2,7 +2,7 @@
 
 Upload PDFs, Markdown or plain-text files and ask questions. Every answer is grounded in your documents and cites the exact source passages.
 
-> Live demo: _add your Vercel URL here after deploying_
+> Live demo: https://ai-doc-qa-sage.vercel.app
 
 ## Features
 
